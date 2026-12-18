@@ -16,6 +16,8 @@ For an existing project, ask the skill to resume from the project's handoff. You
 
 ## How it works
 
+When a decision is easier to see than describe, use [prototype discovery](guided-development/references/prototypes.md). Ask for alternatives, try your shortlist on the same task and combine the best parts. The chosen behavior becomes the basis for implementation and review.
+
 The [ten steps](guided-development/SKILL.md) cover discovery, architecture, scoped delivery, tests, review and revision. [Zoom](guided-development/references/zoom.md) changes explanation depth per area. The [handoff](guided-development/references/continuity.md) keeps the next action and review position in the project. Installing the skill on another machine transfers the workflow. Bring the project and its private records separately to resume work.
 
 ## Maintaining the skill
